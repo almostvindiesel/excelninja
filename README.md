@@ -2,7 +2,7 @@
 
 This is the app that runs on excelninja.com. At the moment it only does a few things
 
-1. Redirects users who visit excelninja.com to John Marsland's Linked In
+1. Redirects users who visit excelninja.com to https://john.marsland.org
 2. Powers a few view layers which load exploratory dashboards
 2. Has api endpoints which power these dashboards
 

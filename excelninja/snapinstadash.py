@@ -26,8 +26,8 @@ import MySQLdb
 # Dashboard Home
 
 @app.route('/')
-def redirect_to_linkedin():
-    return redirect("https://www.linkedin.com/in/johnmarsland", code=302)
+def redirect_to_homepage():
+    return redirect("https://john.marsland.org", code=302)
 
 @app.route('/snap', methods=['GET'])
 def dau():
